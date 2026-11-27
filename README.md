@@ -4,7 +4,9 @@
 
 VLM-CNN Auditor is a local computer-vision auditing prototype. It runs YOLO on a video, asks Qwen3-VL to look for cups that YOLO may have missed, and presents both outputs alongside the source frame. A reviewer can accept, reject or defer each suggestion and export the session with its images, JSON records and checksums.
 
-The current experiment focuses on **physical cups and mugs, COCO class 41**. Its purpose is to test whether a VLM can provide useful review leads beyond a detector's predictions. It preserves predictions and decisions separately so a plausible model answer never silently becomes a training label.
+The cup experiment focuses on **physical cups and mugs, COCO class 41**. Its purpose is to test whether a VLM can provide useful review leads beyond a detector's predictions. It preserves predictions and decisions separately so a plausible model answer never silently becomes a training label.
+
+The standalone **HVAC pipe-insulation reviewer** compares YOLO and SAM 3 on the same frames. It keeps model results, review decisions, and approved labels with versioned JSON exports in PostgreSQL. [HVAC reviewer setup and data guide](hvac/README.md)
 
 ## How it works
 
