@@ -53,4 +53,4 @@ Define/test: verified YOLO errors found, precision/recall of Qwen flags, false-c
 - No secret tokens in repo. Provide `.env.example`.
 - Investigate YOLO/Ultralytics and model licensing before deciding repository/license distribution.
 - Keep changes proposal-only; no unattended model retraining or automated real-world control.
-- Do not tailor the project to EclimAI or any specific business.
+- Keep the project company-neutral.
