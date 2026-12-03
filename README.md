@@ -4,6 +4,10 @@ A computer can miss a cup in a video.<br>
 This tool asks a second computer model to look at the same picture.<br>
 A person can check what both models saw and decide which suggestions to keep.
 
+[Read the case study](https://yousefalsalqan.github.io/projects/vlm-cnn-auditor/) · [See the experiment notes](docs/PROMPT_LOOP_RESULTS.md)
+
+On one test video, Qwen flagged hanging mugs and a red-handled mug that YOLO missed on the same crops. For a cup on a saucer, cropping alone was enough for YOLO to find it.
+
 **Inspect detector errors with a vision-language model and keep the evidence for human review.**
 
 VLM-CNN Auditor is a local computer-vision auditing prototype. It runs YOLO on a video, asks Qwen3-VL to look for cups that YOLO may have missed, and presents both outputs alongside the source frame. A reviewer can accept, reject or defer each suggestion and export the session with its images, JSON records and checksums.
