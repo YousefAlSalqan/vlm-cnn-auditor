@@ -1,5 +1,9 @@
 # VLM-CNN Auditor
 
+A computer can miss a cup in a video.<br>
+This tool asks a second computer model to look at the same picture.<br>
+A person can check what both models saw and decide which suggestions to keep.
+
 **Inspect detector errors with a vision-language model and keep the evidence for human review.**
 
 VLM-CNN Auditor is a local computer-vision auditing prototype. It runs YOLO on a video, asks Qwen3-VL to look for cups that YOLO may have missed, and presents both outputs alongside the source frame. A reviewer can accept, reject or defer each suggestion and export the session with its images, JSON records and checksums.
